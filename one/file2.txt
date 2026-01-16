@@ -3,3 +3,5 @@ This command will show you the history of your repository. It will show you all 
 
 atomic commit
 Atomic commits are a way to make sure that each commit is a self-contained unit of work. This means that if one commit fails, you can always go back to a previous commit and fix the issue. This is important for maintaining a clean and organized history in your repository.
+ 
+ add another marketing section
